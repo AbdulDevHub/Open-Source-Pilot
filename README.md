@@ -1,10 +1,10 @@
 # 🛫 Open Source Pilot: Find and Land Good First Issues with Claude Code
 
-<img src=".github/banner.png" alt="Open Source Pilot: find, claim, fix and land good first issues with Claude Code" width="100%">
+<img src=".github/readme-header.webp" alt="Open Source Pilot: find, claim, fix and land good first issues with Claude Code" width="100%">
 
-![Node 22+](https://img.shields.io/badge/node-%E2%89%A522-339933?logo=nodedotjs&logoColor=white&style=for-the-badge)
-![Language: TypeScript](https://img.shields.io/badge/language-TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge)
-![Works With Claude Code](https://img.shields.io/badge/works%20with-Claude%20Code-d97757?style=for-the-badge)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/node-%E2%89%A522.svg?variant=secondary&amp;split=true&amp;mode=dark&amp;logo=nodedotjs"><img src="https://shieldcn.dev/badge/node-%E2%89%A522.svg?variant=secondary&amp;split=true&amp;mode=light&amp;logo=nodedotjs" alt="Node 22+"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/language-TypeScript.svg?variant=secondary&amp;split=true&amp;mode=dark&amp;logo=typescript"><img src="https://shieldcn.dev/badge/language-TypeScript.svg?variant=secondary&amp;split=true&amp;mode=light&amp;logo=typescript" alt="Language: TypeScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/works%20with-Claude%20Code.svg?variant=secondary&amp;split=true&amp;mode=dark&amp;logo=claude"><img src="https://shieldcn.dev/badge/works%20with-Claude%20Code.svg?variant=secondary&amp;split=true&amp;mode=light&amp;logo=claude" alt="Works With Claude Code"></picture>
 
 ---
 
